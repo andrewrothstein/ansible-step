@@ -1,6 +1,6 @@
 ---
 # defaults file for step
-step_ver: 0.28.6
+step_ver: 0.31.0
 step_mirror: https://github.com/smallstep/cli/releases/download
 step_arch_map:
   aarch64: arm64
@@ -192,3 +192,138 @@ step_checksums:
     windows_amd64: sha256:5fe37311ab0167020076143d851487bddddb34dd707ed9d53de2cdf3119567bc
     # https://github.com/smallstep/cli/releases/download/v0.28.6/step_windows_0.28.6_arm64.zip
     windows_arm64: sha256:96cb41e28d59ddabaa48cadb06ac504c6bcab3e9c338971ac33e1278d87ef75a
+  '0.28.7':
+    # https://github.com/smallstep/cli/releases/download/v0.28.7/step_darwin_0.28.7_amd64.tar.gz
+    darwin_amd64: sha256:d2359fd0ce1439eddea7e02f3d00ab3e885fa15a8aafc70d96258491c4c3f269
+    # https://github.com/smallstep/cli/releases/download/v0.28.7/step_darwin_0.28.7_arm64.tar.gz
+    darwin_arm64: sha256:677790d8b82d6fc6a35180f687c1d3f0f2d101d2b53ccfdc0f8e34a6cf636a10
+    # https://github.com/smallstep/cli/releases/download/v0.28.7/step_linux_0.28.7_amd64.tar.gz
+    linux_amd64: sha256:52e586351a2e05342a53fbaa9f91ce7b11622872a8a7a68ec27e9198d2d03460
+    # https://github.com/smallstep/cli/releases/download/v0.28.7/step_linux_0.28.7_arm64.tar.gz
+    linux_arm64: sha256:6f095e707217e1ee56730bfdb1aef0b4003f5ad15f02b728a5d10b7e9c23e4cf
+    # https://github.com/smallstep/cli/releases/download/v0.28.7/step_linux_0.28.7_armv7.tar.gz
+    linux_armv7: sha256:9009e19d0f14de47fb72d9a3eef82675e7442ce83f5dded9405de3e3113446e6
+    # https://github.com/smallstep/cli/releases/download/v0.28.7/step_windows_0.28.7_amd64.zip
+    windows_amd64: sha256:e4b8725bdf1e59818eb8dd1ad24c6f0fba5ff169f07169ff822b0162251930de
+    # https://github.com/smallstep/cli/releases/download/v0.28.7/step_windows_0.28.7_arm64.zip
+    windows_arm64: sha256:b2e367a4ea9b2a0be34236be6391761ac5ac1d9415362eb97dd605aff6c6eb36
+  '0.29.0':
+    # https://github.com/smallstep/cli/releases/download/v0.29.0/step_darwin_0.29.0_amd64.tar.gz
+    darwin_amd64: sha256:826671c46c09d586415f9e0ece08f3f8a48d276e92257f88be793daef28dd605
+    # https://github.com/smallstep/cli/releases/download/v0.29.0/step_darwin_0.29.0_arm64.tar.gz
+    darwin_arm64: sha256:62ca605a175154e1667bd6ab01c232abe338ba573fcb0bcd990ed017978a9ea0
+    # https://github.com/smallstep/cli/releases/download/v0.29.0/step_linux_0.29.0_amd64.tar.gz
+    linux_amd64: sha256:4e043c2f63aee5a0fa5512dec82c4109b83fd88f9c924f8911ad697c061a40d8
+    # https://github.com/smallstep/cli/releases/download/v0.29.0/step_linux_0.29.0_arm64.tar.gz
+    linux_arm64: sha256:5295637219b8170982f6ed13aa73a5cb40829b57f459edec1b98d14af3940426
+    # https://github.com/smallstep/cli/releases/download/v0.29.0/step_linux_0.29.0_armv7.tar.gz
+    linux_armv7: sha256:411bb3f94e7049ff3bfabecad73ac36ee869e1c38ff8bda4bbcf9c2baa14a956
+    # https://github.com/smallstep/cli/releases/download/v0.29.0/step_windows_0.29.0_amd64.zip
+    windows_amd64: sha256:7f77c7e12a02befac8430b91ce3ac1fd6d2330bd8e9f47b34c6d29de0fca698b
+    # https://github.com/smallstep/cli/releases/download/v0.29.0/step_windows_0.29.0_arm64.zip
+    windows_arm64: sha256:fa9b156aaa8ea5d2cda1202906a9ae6cc3908963557de1a2f0a24ced68ffd1e6
+  '0.30.0':
+    # https://github.com/smallstep/cli/releases/download/v0.30.0/step_darwin_0.30.0_amd64.tar.gz
+    darwin_amd64: sha256:4b9e8205e335401f6490cf55ce8d6291918508312e59ffc07c16e6b04cf35e48
+    # https://github.com/smallstep/cli/releases/download/v0.30.0/step_darwin_0.30.0_arm64.tar.gz
+    darwin_arm64: sha256:d82e4dc98a9c7bf5f0feab65c4ea71013e5126bb1b3480648c32e65e865320ea
+    # https://github.com/smallstep/cli/releases/download/v0.30.0/step_linux_0.30.0_amd64.tar.gz
+    linux_amd64: sha256:990034c0a3adece2c39b87377d095896dd92e23156ad49a63a74b843331f71f6
+    # https://github.com/smallstep/cli/releases/download/v0.30.0/step_linux_0.30.0_arm64.tar.gz
+    linux_arm64: sha256:3930500792f0f3826c1798ede3f45675460903e2903e7ce481bfa7b8af38eede
+    # https://github.com/smallstep/cli/releases/download/v0.30.0/step_linux_0.30.0_armv7.tar.gz
+    linux_armv7: sha256:e18558fbfda26fb2aedddb5db80bdbd70626b930ec102fac4e0ecfa63c7b147a
+    # https://github.com/smallstep/cli/releases/download/v0.30.0/step_windows_0.30.0_amd64.zip
+    windows_amd64: sha256:1de76140034f48d12a56d196491f102fe67eb99761b96421f3c81535235994a0
+    # https://github.com/smallstep/cli/releases/download/v0.30.0/step_windows_0.30.0_arm64.zip
+    windows_arm64: sha256:c6050ca9b7e319ebe30dced14378bfd127519f96a5a630c3acfbae3c7238df5c
+  '0.30.1':
+    # https://github.com/smallstep/cli/releases/download/v0.30.1/step_darwin_0.30.1_amd64.tar.gz
+    darwin_amd64: sha256:21ddaeeb107252417bb345b0a7ad0e072f3a6fb538f4b84b2e0a4b82388064e4
+    # https://github.com/smallstep/cli/releases/download/v0.30.1/step_darwin_0.30.1_arm64.tar.gz
+    darwin_arm64: sha256:b03bcab951b3247f2e73f5d28aa683cac6469cff044dd7c10646635aafafc3b3
+    # https://github.com/smallstep/cli/releases/download/v0.30.1/step_linux_0.30.1_amd64.tar.gz
+    linux_amd64: sha256:041bace51dfaa711dccec794fa6e7db85b4bed172f50fca8724aac6040a5004a
+    # https://github.com/smallstep/cli/releases/download/v0.30.1/step_linux_0.30.1_arm64.tar.gz
+    linux_arm64: sha256:331af12a36f3086e0feb5365a549f5294a183f01409e803137582946207228c9
+    # https://github.com/smallstep/cli/releases/download/v0.30.1/step_linux_0.30.1_armv7.tar.gz
+    linux_armv7: sha256:ef01c6b679fb47c4db0bfef5abcc6948373bd0c8f683b8669b012d5df30f4191
+    # https://github.com/smallstep/cli/releases/download/v0.30.1/step_windows_0.30.1_amd64.zip
+    windows_amd64: sha256:df2315a8df0fa5a9f6d87cec081fe89deecc62ed3a6113d9243c24246b53caea
+    # https://github.com/smallstep/cli/releases/download/v0.30.1/step_windows_0.30.1_arm64.zip
+    windows_arm64: sha256:d773f6bc51e2d82bd38808d9e9fb2e5a76111d66bc87d3da62d31c29017a40a9
+  '0.30.2':
+    # https://github.com/smallstep/cli/releases/download/v0.30.2/step_darwin_0.30.2_amd64.tar.gz
+    darwin_amd64: sha256:d3fbc24b5807c09f6e60b697d64f12ac30baedb007b8a53cf1670955f9ab585b
+    # https://github.com/smallstep/cli/releases/download/v0.30.2/step_darwin_0.30.2_arm64.tar.gz
+    darwin_arm64: sha256:3ec0836af9e2948f5eaf341fc6a5441f4d826a26fa0560f9220d21072af45830
+    # https://github.com/smallstep/cli/releases/download/v0.30.2/step_linux_0.30.2_amd64.tar.gz
+    linux_amd64: sha256:abf5ffe9a39c01c7b4e777d50a96f30f33f5bd8eeafa2dfeef22b8a4abeee14a
+    # https://github.com/smallstep/cli/releases/download/v0.30.2/step_linux_0.30.2_arm64.tar.gz
+    linux_arm64: sha256:7d66fa62949d64142b053db1c86ee29037088919cd329ac7966b15b09e914230
+    # https://github.com/smallstep/cli/releases/download/v0.30.2/step_linux_0.30.2_armv7.tar.gz
+    linux_armv7: sha256:49478e80ae351cb8d8f4df0bdccd465921730ce928dc961f6f0be9c5b581b118
+    # https://github.com/smallstep/cli/releases/download/v0.30.2/step_windows_0.30.2_amd64.zip
+    windows_amd64: sha256:e4b71d4f1cc6c538fdb4f2b3070bfcccc6f214cc9b71bfdf699c8cdb1c4997b8
+    # https://github.com/smallstep/cli/releases/download/v0.30.2/step_windows_0.30.2_arm64.zip
+    windows_arm64: sha256:bebe7723294071b33046a2271dc800dba68e922be80b937de01f1b5cabe8733a
+  '0.30.4':
+    # https://github.com/smallstep/cli/releases/download/v0.30.4/step_darwin_0.30.4_amd64.tar.gz
+    darwin_amd64: sha256:d7fc395acbfb32a1fbacbb71e920380e9ca8898269145cd5aea5ae3fccddb758
+    # https://github.com/smallstep/cli/releases/download/v0.30.4/step_darwin_0.30.4_arm64.tar.gz
+    darwin_arm64: sha256:bde3f46af7b00cb61053d38ab09113ea0f3352b7cab19f52ef0e10d617d892dd
+    # https://github.com/smallstep/cli/releases/download/v0.30.4/step_linux_0.30.4_amd64.tar.gz
+    linux_amd64: sha256:3842c6765b48f896921a394826fa69fdcaf78e1a4f3dd95926e5c67d8cc31c30
+    # https://github.com/smallstep/cli/releases/download/v0.30.4/step_linux_0.30.4_arm64.tar.gz
+    linux_arm64: sha256:fda3cd6ca0b9a12085c3eed774256e1fe989df0f7b3f0015893b26aed9d23017
+    # https://github.com/smallstep/cli/releases/download/v0.30.4/step_linux_0.30.4_armv7.tar.gz
+    linux_armv7: sha256:58bc41bbc6d81f2d51e45173389b0d00b639f4c9f727f4d65a0b0e8e26d17552
+    # https://github.com/smallstep/cli/releases/download/v0.30.4/step_windows_0.30.4_amd64.zip
+    windows_amd64: sha256:4d8e7ddabb6e689a2b7a2289d0d4c2bfd25819218802f3f4293e19b23571581a
+    # https://github.com/smallstep/cli/releases/download/v0.30.4/step_windows_0.30.4_arm64.zip
+    windows_arm64: sha256:2a1d177060114cf8981e79bf3bdae338326015ba34ab9af4b8c844a4e0800d09
+  '0.30.5':
+    # https://github.com/smallstep/cli/releases/download/v0.30.5/step_darwin_0.30.5_amd64.tar.gz
+    darwin_amd64: sha256:ef7afc71fc1b648c59676cd27ff2a7ecd818b2208ddfb88d0068e16b6b0b76f2
+    # https://github.com/smallstep/cli/releases/download/v0.30.5/step_darwin_0.30.5_arm64.tar.gz
+    darwin_arm64: sha256:0f98137b67c7584b19f27fe71be0d9f32d1ad6816847611061af27bccf48ba21
+    # https://github.com/smallstep/cli/releases/download/v0.30.5/step_linux_0.30.5_amd64.tar.gz
+    linux_amd64: sha256:d2c601c35683593553ea02e46757abfcc85f29823b9cd773712bfb4d7a14381a
+    # https://github.com/smallstep/cli/releases/download/v0.30.5/step_linux_0.30.5_arm64.tar.gz
+    linux_arm64: sha256:768ca18840d7b6d10b8b36000da77c515cd4c24f2652cc0eebfb1f7e32321794
+    # https://github.com/smallstep/cli/releases/download/v0.30.5/step_linux_0.30.5_armv7.tar.gz
+    linux_armv7: sha256:bf9d270569d18cfb71def42fb516c1801597ef9852238c452cff196fa0ca2e0c
+    # https://github.com/smallstep/cli/releases/download/v0.30.5/step_windows_0.30.5_amd64.zip
+    windows_amd64: sha256:e3c3adf6b38fae5bfed76322f8507eb9b81b704eb1747a207430bfcb9bf0c521
+    # https://github.com/smallstep/cli/releases/download/v0.30.5/step_windows_0.30.5_arm64.zip
+    windows_arm64: sha256:8be1fcf5507d285bcc5fa591dd24c6e35e585357f3690e63fc0195121b5db4f0
+  '0.30.6':
+    # https://github.com/smallstep/cli/releases/download/v0.30.6/step_darwin_0.30.6_amd64.tar.gz
+    darwin_amd64: sha256:67b499409f06395ec1c7e0b31c0c5a65a9151104e999e52af8611854966851d4
+    # https://github.com/smallstep/cli/releases/download/v0.30.6/step_darwin_0.30.6_arm64.tar.gz
+    darwin_arm64: sha256:33cf8015b875f5d370b93c03d794eb7ba371e5c64569604c72cce6b5cbefd11f
+    # https://github.com/smallstep/cli/releases/download/v0.30.6/step_linux_0.30.6_amd64.tar.gz
+    linux_amd64: sha256:e44a5dc5f880a694b24a0f2941a69a81b0bc6ee053170fdfde18453d4d5816de
+    # https://github.com/smallstep/cli/releases/download/v0.30.6/step_linux_0.30.6_arm64.tar.gz
+    linux_arm64: sha256:eff511c3e6797039702e74fada62b10b079e413742f925703e5b7d810e611619
+    # https://github.com/smallstep/cli/releases/download/v0.30.6/step_linux_0.30.6_armv7.tar.gz
+    linux_armv7: sha256:bb80c0afda05c30f5ab8fd414fcde0037e341fbc75e68e025a6b09e02081b201
+    # https://github.com/smallstep/cli/releases/download/v0.30.6/step_windows_0.30.6_amd64.zip
+    windows_amd64: sha256:330c5cc946bb041796c10a5469866133c6fefdda9461757a0d42470959eeefbf
+    # https://github.com/smallstep/cli/releases/download/v0.30.6/step_windows_0.30.6_arm64.zip
+    windows_arm64: sha256:fc1d054379a9d926a36e83ee145ec945b86db993a24cbf8be22829c08e3daf54
+  '0.31.0':
+    # https://github.com/smallstep/cli/releases/download/v0.31.0/step_darwin_0.31.0_amd64.tar.gz
+    darwin_amd64: sha256:4b928a936e9d2ff3bfa6f7638003a9e46c702a27cf515169c6e5996ade8cd23e
+    # https://github.com/smallstep/cli/releases/download/v0.31.0/step_darwin_0.31.0_arm64.tar.gz
+    darwin_arm64: sha256:91963c7c1ef6654dda61ff2f99cff2b8e95efce198d8c7b3532a00a8f253bf41
+    # https://github.com/smallstep/cli/releases/download/v0.31.0/step_linux_0.31.0_amd64.tar.gz
+    linux_amd64: sha256:a7e13726efa8782f3d5459174dacf602ab3514b9431f2d42a6a75950b7685e5f
+    # https://github.com/smallstep/cli/releases/download/v0.31.0/step_linux_0.31.0_arm64.tar.gz
+    linux_arm64: sha256:9937964c7d47de47a511cd775bd07101b8ee9854db210abd402c69093f0a6fd4
+    # https://github.com/smallstep/cli/releases/download/v0.31.0/step_linux_0.31.0_armv7.tar.gz
+    linux_armv7: sha256:376fe97c7caed117a3abf29dc418daedb07c49036fa4f994dfbf3a993703ed58
+    # https://github.com/smallstep/cli/releases/download/v0.31.0/step_windows_0.31.0_amd64.zip
+    windows_amd64: sha256:3b8dc1245fb1dffe3b57bf10cac9b3da9808ed42f7274f869085e1086214d0f4
+    # https://github.com/smallstep/cli/releases/download/v0.31.0/step_windows_0.31.0_arm64.zip
+    windows_arm64: sha256:f5be7139b78db9d051274c029cc3aefa7d87c16d4867a430eddfebdc8689d922
