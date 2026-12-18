@@ -41,6 +41,6 @@ dl_ver() {
     dl "$ver" windows arm64 zip
 }
 
-for v in "${@:-0.31.0}"; do
+for v in "${@:-0.31.1}"; do
     dl_ver "$v"
 done
